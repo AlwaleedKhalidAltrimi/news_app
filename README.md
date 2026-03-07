@@ -158,12 +158,15 @@ Contributions are welcome! Feel free to fork the repository and submit pull requ
 ## 📷 Screenshots
 
 <div align="center">
-  <img src="screenshots/screenshot1.png" alt="Home Screen" width="30%" style="margin: 10px;">
-  <img src="screenshots/screenshot2.png" alt="Category Selection" width="30%" style="margin: 10px;">
-  <img src="screenshots/screenshot3.png" alt="News Articles List" width="30%" style="margin: 10px;">
-  <img src="screenshots/screenshot4.png" alt="Article Details" width="30%" style="margin: 10px;">
-  <img src="screenshots/screenshot5.png" alt="News Feed" width="30%" style="margin: 10px;">
-  <img src="screenshots/screenshot6.png" alt="App Interface" width="30%" style="margin: 10px;">
+  <img src="screenshots/screenshot1.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot2.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot3.png" width="250" style="margin:10px;">
+</div>
+
+<div align="center">
+  <img src="screenshots/screenshot4.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot5.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot6.png" width="250" style="margin:10px;">
 </div>
 
 ---
