@@ -158,15 +158,15 @@ Contributions are welcome! Feel free to fork the repository and submit pull requ
 ## 📷 Screenshots
 
 <div align="center">
-  <img src="screenshots/screenshot1.png" width="250" style="margin:10px;">
-  <img src="screenshots/screenshot2.png" width="250" style="margin:10px;">
-  <img src="screenshots/screenshot3.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot1.png" width="300" style="margin:20px;">
+  <img src="screenshots/screenshot2.png" width="300" style="margin:20px;">
+  <img src="screenshots/screenshot3.png" width="300" style="margin:20px;">
 </div>
 
 <div align="center">
-  <img src="screenshots/screenshot4.png" width="250" style="margin:10px;">
-  <img src="screenshots/screenshot5.png" width="250" style="margin:10px;">
-  <img src="screenshots/screenshot6.png" width="250" style="margin:10px;">
+  <img src="screenshots/screenshot4.png" width="300" style="margin:20px;">
+  <img src="screenshots/screenshot5.png" width="300" style="margin:20px;">
+  <img src="screenshots/screenshot6.png" width="300" style="margin:20px;">
 </div>
 
 ---
